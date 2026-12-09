@@ -231,6 +231,17 @@ document.addEventListener('DOMContentLoaded', () => {
     `;
   }
 
+  function githubLinkHtml(value) {
+    if (!value) return '';
+    try {
+      const url = new URL(value);
+      if (url.protocol !== 'https:' || url.hostname !== 'github.com') return '';
+      return `<a class="btn-hire-me" href="${escapeHtml(url.href)}" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>`;
+    } catch {
+      return '';
+    }
+  }
+
   function initProjectsView() {
     const grid = document.getElementById('projects-grid');
     const filterBar = document.getElementById('projects-filter-bar');
@@ -245,7 +256,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (list.length === 0) {
         grid.innerHTML = awaitingFilesHtml(
           'Projects coming soon',
-          'Placeholder work has been cleared. Cybersecurity write-ups will show here as click-to-reveal questions and answers — not PDFs — after the files are uploaded.'
+          'Project details and GitHub links will be added here when available.'
         );
         return;
       }
@@ -293,6 +304,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <h3>Answer</h3>
               <p>${escapeHtml(p.answer || 'Answer will be added with this write-up.')}</p>
             </div>
+            ${githubLinkHtml(p.githubUrl)}
             ${engageHtml(`project-${p.id}`)}
           </div>
         </article>
@@ -338,7 +350,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (list.length === 0) {
       certsGrid.innerHTML = awaitingFilesHtml(
         'Certificates coming soon',
-        'Placeholder credentials have been removed. Official files and verification links will be added when they are uploaded.'
+        'Certifications and verification links will be added here when available.'
       );
       return;
     }

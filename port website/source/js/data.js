@@ -42,7 +42,8 @@ const PORTFOLIO_DATA = {
   // Cybersecurity write-ups: click a card to reveal question + answer (no PDF embeds).
   // Add items when ready, e.g.:
   // { id: "lab-1", title: "Room name", category: "appsec", categoryLabel: "AppSec",
-  //   question: "The prompt or challenge question.", answer: "The solution or write-up." }
+  //   question: "The prompt or challenge question.", answer: "The solution or write-up.",
+  //   githubUrl: "https://github.com/username/repository" }
   projects: [],
 
   // Add certificates after files/IDs are ready. Leave empty until then.
