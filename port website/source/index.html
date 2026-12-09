@@ -28,7 +28,7 @@
         <li><button class="nav-link-clean active" data-view="home">Home</button><span class="nav-separator">/</span></li>
         <li><button class="nav-link-clean" data-view="about">About</button><span class="nav-separator">/</span></li>
         <li><button class="nav-link-clean" data-view="projects">Projects</button><span class="nav-separator">/</span></li>
-        <li><button class="nav-link-clean" data-view="certificates">Certificates</button><span class="nav-separator">/</span></li>
+        <li><button class="nav-link-clean" data-view="certificates">Education</button><span class="nav-separator">/</span></li>
         <li><button class="nav-link-clean" data-view="labs">Labs</button><span class="nav-separator">/</span></li>
         <li><button class="nav-link-clean" data-view="contact">Contact</button></li>
       </ul>
@@ -166,7 +166,7 @@
       <div class="editorial-header">
         <span class="editorial-tag">Portfolio</span>
         <h1 class="editorial-title">Cybersecurity projects</h1>
-        <p class="section-lede">Write-ups open as question and answer — not embedded PDFs. Files will be added here when they are ready.</p>
+        <p class="section-lede">Explore selected security projects, write-ups, and links to their source code.</p>
       </div>
 
       <div class="projects-filter-bar" id="projects-filter-bar" hidden>
@@ -266,10 +266,26 @@
     <div class="container">
       <div class="editorial-header">
         <span class="editorial-tag">Credentials</span>
-        <h1 class="editorial-title">Official certifications</h1>
-        <p class="section-lede">Certificate files will appear here after they are uploaded. No placeholder credentials in the meantime.</p>
+        <h1 class="editorial-title">Education &amp; certifications</h1>
+        <p class="section-lede">Education, professional development, and verified credentials.</p>
       </div>
-      <div id="certs-grid" class="certs-grid-clean"></div>
+      <section aria-labelledby="education-heading">
+        <div class="editorial-header">
+          <span class="editorial-tag">Learning</span>
+          <h2 id="education-heading" class="editorial-title">Education</h2>
+        </div>
+        <div class="empty-state awaiting-files">
+          <h3>Education details coming soon</h3>
+          <p>Education details will be added here when available.</p>
+        </div>
+      </section>
+      <section class="credentials-section" aria-labelledby="certifications-heading">
+        <div class="editorial-header">
+          <span class="editorial-tag">Credentials</span>
+          <h2 id="certifications-heading" class="editorial-title">Certifications</h2>
+        </div>
+        <div id="certs-grid" class="certs-grid-clean"></div>
+      </section>
     </div>
   </section>
 

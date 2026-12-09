@@ -1593,6 +1593,10 @@ body { background: var(--bg-page); color: var(--text-dark); }
   padding: 130px 0 100px;
 }
 
+.credentials-section {
+  margin-top: 64px;
+}
+
 .certs-grid-clean {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
